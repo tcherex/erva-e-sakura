@@ -2,7 +2,7 @@
 
 Cozy sim top-down numa vila onde o casario missioneiro gaúcho (taipa, telha capa-e-canal, cuia) se mistura a um vilarejo japonês (torii, lanternas de pedra, cerejeiras). Você cultiva **erva-mate** e **chá verde**, conversa com a Dona Kiyoe e atende os fregueses da casa de chá servindo **chimarrão** ou **matcha**. A meta: juntar **50 moedas até o fim do Dia 3**.
 
-**Jogue no navegador:** https://dunkelhai.github.io/erva-e-sakura/
+**Jogue no navegador:** https://tcherex.github.io/erva-e-sakura/
 
 Feito com Phaser 3 + TypeScript + Vite. Toda a arte é gerada por código (sem imagens externas).
 
@@ -76,7 +76,7 @@ src/
 
 ## Créditos
 
-- Código e arte gerada por código: projeto próprio (licença MIT).
+- Código e arte gerada por código: Alysson Borges ([Tchê-Rex Games](https://github.com/tcherex)).
 - Fontes: [Kaisei Decol](https://fonts.google.com/specimen/Kaisei+Decol) e [Zen Maru Gothic](https://fonts.google.com/specimen/Zen+Maru+Gothic), via Google Fonts (SIL Open Font License).
 - Sons sintetizados em tempo real com a Web Audio API.
 - Nenhum asset externo (Kenney ou outro) foi usado.
@@ -115,4 +115,15 @@ Escolhas tomadas sem consulta, para registro:
 
 ## Licença
 
-MIT © 2026 dunkelhai
+Este jogo é aberto para estudar, jogar e modificar, **mas não para lucrar com ele**.
+
+| O quê | Licença | Pode | Não pode |
+|---|---|---|---|
+| **Código** (`src/`, configs) | [PolyForm Noncommercial 1.0.0](LICENSE.md) | estudar, modificar, usar em aula, em projetos pessoais e de pesquisa | vender, usar em produto ou serviço pago |
+| **Arte, som, música, personagens e textos** | [CC BY-NC-ND 4.0](LICENSE-ASSETS.txt) | compartilhar como está, com crédito | uso comercial, versões modificadas |
+| **Nome e logo Tchê-Rex** | Todos os direitos reservados | citar o estúdio | usar como marca sua |
+
+Até o commit `c7ba988` este projeto era distribuído sob a licença MIT; cópias obtidas até ali continuam valendo sob ela.
+
+Quer usar algo comercialmente? Fale com [@dunkelhai](https://github.com/dunkelhai).
+Contribuições seguem os [termos de contribuição](https://github.com/tcherex/.github/blob/main/CONTRIBUTING.md#termos-de-contribuição-importante).
