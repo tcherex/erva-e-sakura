@@ -2,7 +2,7 @@
 
 Cozy sim top-down numa vila onde o casario missioneiro gaúcho (taipa, telha capa-e-canal, cuia) se mistura a um vilarejo japonês (torii, lanternas de pedra, cerejeiras). Você cultiva **erva-mate** e **chá verde**, conversa com a Dona Kiyoe e atende os fregueses da casa de chá servindo **chimarrão** ou **matcha**. A meta: juntar **50 moedas até o fim do Dia 3**.
 
-**Jogue no navegador:** https://tcherex.github.io/erva-e-sakura/
+**Jogue no navegador:** https://tcherex.com/erva-e-sakura/
 
 Feito com Phaser 3 + TypeScript + Vite. Toda a arte é gerada por código (sem imagens externas).
 
